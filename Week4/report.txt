@@ -1,0 +1,10 @@
+Student Performance Analysis Report
+
+Highest Marks: 95
+Lowest Marks: 34
+Average Marks: 71.73
+
+Insights:
+1. Highest score is 95.
+2. Average score is 71.73.
+3. Overall student performance is satisfactory.
